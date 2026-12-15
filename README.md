@@ -2,6 +2,8 @@
 
 Config-driven CRM and internal app generator built with Next.js 14, Prisma, and PostgreSQL.
 
+Live demo: https://app-generator-inky.vercel.app
+
 ## Problem it solves
 
 Small teams frequently rebuild the same CRUD screens, role-gated tables, and CSV import flows for every internal tracker. This project stores app configuration and entity records in PostgreSQL so new entities and views can be driven from configuration state rather than hardcoding separate tables per workflow.
@@ -62,4 +64,5 @@ Capture the main entity builder or table view and save it as `docs/app-generator
 - Add Zod validation schemas for `AppConfigState` JSON payloads to prevent malformed configs from breaking rendered views.
 - Add integration tests for CSV import and auth-protected API routes.
 - Pin or upgrade `next-auth` once a stable v5 release is selected.
+
 
