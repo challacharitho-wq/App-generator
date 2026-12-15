@@ -1,4 +1,4 @@
-# App-generator
+﻿# App-generator
 
 Config-driven CRM and internal app generator built with Next.js 14, Prisma, and PostgreSQL.
 
@@ -56,10 +56,10 @@ Capture the main entity builder or table view and save it as `docs/app-generator
 - Core schema, auth setup, and UI components are implemented.
 - No automated test suite yet.
 - Uses `next-auth` v5 beta, which has breaking API changes between beta releases.
-- Debug log files (`build-log.txt`, `next-dev.err.log`, `next-dev.out.log`) were committed in the root directory and should be removed.
 
 ## What I would build next
 
 - Add Zod validation schemas for `AppConfigState` JSON payloads to prevent malformed configs from breaking rendered views.
 - Add integration tests for CSV import and auth-protected API routes.
 - Pin or upgrade `next-auth` once a stable v5 release is selected.
+
